@@ -10,6 +10,6 @@ Upload these **MATLAB** files to Canvas (or zip this folder):
 
 In MATLAB, set the current folder to **this directory**, then run `project1_run_all` or each script separately.
 
-**Problem 2** is written work (no code required).
+**Problem 2** is written work
 
 **Toolbox:** `csape` (Curve Fitting Toolbox) is used for natural and periodic splines.
